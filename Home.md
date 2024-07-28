@@ -1,7 +1,7 @@
 Welcome to the progression wiki!
 
 Next things to add
-- quest displays all quest stages
+[] quest displays all quest stages
 - save character in localstorage as well as player
 - login streak
 - more simple quests
