@@ -2,10 +2,10 @@ Welcome to the progression wiki!
 
 Next things to add
 - [ ] quest displays all quest stages
-- save character in localstorage as well as player
-- login streak
-- more simple quests
-- display coins and health in info bar
+- [ ] save character in localstorage as well as player
+- [ ] login streak
+- [ ] more simple quests
+- [ ] display coins and health in info bar
 
 Later things to add
 - more rewards
