@@ -1,10 +1,10 @@
 Welcome to the progression wiki!
 
 Next things to add
-- [x] quest displays all quest stages
-- [ ] save character in localstorage as well as player
-- [ ] login streak
-- [ ] more simple quests
+- [x] quest displays all quest stages (done 2024-07-28)
+- [x] save character in localstorage as well as player (done 2024-07-28)
+- [ ] login streak (WIP)
+- [x] more simple quests (done 2024-07-28 - one more simple quest, and test quest)
 - [ ] display coins and health in info bar
 
 Later things to add
