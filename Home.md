@@ -14,6 +14,7 @@ Later things to add
 - activity categories
 - skills with levelling, linked to activities
 - XP modifier
+- bootstrap
 - onscreen timer
 
 Future features
@@ -24,4 +25,5 @@ Future features
 - travel
 - NPCs
 - NPC schedules
+- tutorial
 
