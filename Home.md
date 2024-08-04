@@ -1,7 +1,7 @@
 Welcome to the *Progression wiki*!
 
 Currently working on: 
-- quest storyline - join a trade
+- quest storyline - join a trade. This means implementing quest results that change the character state in a meaningful way, eg which makes different quests available
 
 Recently added:
 - [x] quest displays all quest stages (done 2024-07-28)
