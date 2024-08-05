@@ -1,7 +1,6 @@
-Welcome to the *Progression wiki*!
+Welcome to the **Progression** wiki!
 
-Current release:
-## Version v0.1.0
+## Current release: Version v0.1.0
 ### Features:
 - basic design
 - basic quest functionality
